@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hindesightpictures.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hindesightpictures.com/assets/img/films/a-proper-picture-1.jpg</image:loc>
+      <image:title>A Proper Picture — Hindesight Pictures</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hindesightpictures.com/assets/img/films/red-box-3.jpg</image:loc>
+      <image:title>Red Box — Hindesight Pictures</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hindesightpictures.com/films/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hindesightpictures.com/assets/img/films/red-box-3.jpg</image:loc>
+      <image:title>Red Box (2026)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hindesightpictures.com/assets/img/films/a-proper-picture-1.jpg</image:loc>
+      <image:title>A Proper Picture (2026)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hindesightpictures.com/assets/img/films/k1000-poster.jpg</image:loc>
+      <image:title>K1000 (2022)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hindesightpictures.com/about/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hindesightpictures.com/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hindesightpictures.com/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hindesightpictures.com/cookies/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
